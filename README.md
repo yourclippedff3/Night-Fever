@@ -63,3 +63,9 @@ This build includes an original procedural bite motion and uses the game's audio
 [Run the tests](tests/README.md) · [All releases](https://github.com/yourclippedff3/Night-Fever/releases)
 
 When reporting an issue, include your game and VISE versions, control method, approximate pack size, and steps to reproduce it. Remove personal paths from any log excerpts.
+## Credits
+
+- **VISE / VODKA runtime** — native-call bridge, tracked entity creation, phone/UI bridges, pose FK system, and the bundled `scripts/lib` helpers (UI kit, phone apps, social feed, bite tracks) that this mod is built on.
+- **Luau** — the programming language this mod is written in (open-source, by Roblox).
+- **GTA VI 1.0.2.1 (Rockstar Games)** — game and all of its assets. Night Fever VI is an unofficial fan-made single-player mod and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+- **Night Fever VI contributors** — infection AI, outbreak simulation, in-world emergency deployments, and gameplay balancing.
