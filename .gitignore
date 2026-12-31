@@ -1,0 +1,18 @@
+# Local game, launcher and test artifacts
+*.log
+*.zip
+*.wav
+*.dll
+*.exe
+*.pdb
+*.dat
+*.bak
+.env
+.env.*
+.vscode/
+.idea/
+scripts/.data/
+scripts/.disabled/
+tests/desktop-test.txt
+Thumbs.db
+.DS_Store
