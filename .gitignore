@@ -1,7 +1,9 @@
 # Local game, launcher and test artifacts
 *.log
 *.zip
+!downloads/Night-Fever-VI-*.zip
 *.wav
+!scripts/NightFeverVI/*.wav
 *.dll
 *.exe
 *.pdb

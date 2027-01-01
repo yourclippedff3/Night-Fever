@@ -1,5 +1,7 @@
 # Gameplay checks
 
+> These checks were written for v1.13.1 and do not match the current scripts. To run them, check out the `v1.13.1` tag first.
+
 Run the suite from the repository root on Windows with PowerShell 7, the Luau CLI tools and a VISE installation for GTA VI 1.0.2.1. The game can stay closed.
 
 ```powershell
