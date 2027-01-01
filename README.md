@@ -4,7 +4,7 @@
 
 **Play as the first infected.** Bite a pedestrian, watch them turn, and follow the red dots as the outbreak spreads across Leonida. A scratch gives someone time to leave the scene before they turn.
 
-[**Download v1.29.0 for Windows**](https://github.com/yourclippedff3/Night-Fever/releases/download/v1.29.0/Night-Fever-VI-1.29.0.zip) · [Release notes](https://github.com/yourclippedff3/Night-Fever/releases/latest) · [Gameplay guide](GAMEPLAY.md) · [Report a bug](https://github.com/yourclippedff3/Night-Fever/issues/new)
+[**Download v1.29.0 for Windows**](https://github.com/yourclippedff3/Night-Fever/raw/main/downloads/Night-Fever-VI-1.29.0.zip) · [Release notes](RELEASE_NOTES.md) · [Gameplay guide](GAMEPLAY.md) · [Report a bug](https://github.com/yourclippedff3/Night-Fever/issues/new)
 
 | Game | Runtime | Input |
 | --- | --- | --- |
@@ -14,7 +14,7 @@
 
 ## Get started
 
-1. Close the game and extract the [Community Edition ZIP](https://github.com/yourclippedff3/Night-Fever/releases/download/v1.29.0/Night-Fever-VI-1.29.0.zip).
+1. Close the game and extract the [Community Edition ZIP](https://github.com/yourclippedff3/Night-Fever/raw/main/downloads/Night-Fever-VI-1.29.0.zip).
 2. Find your VODKA folder. Check that it already contains `scripts/lib/world_helpers.luau`, which comes with VISE. Back up any older Night Fever files, including your own sounds in `scripts/NightFeverVI`.
 3. Merge the included `scripts` folder into that VODKA folder. Keep your other scripts and libraries in place.
 4. Launch through VODKA with VISE enabled. In free roam, stand on foot and press **Z** or hold **LS** and click **RS**.
