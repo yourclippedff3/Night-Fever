@@ -1,6 +1,45 @@
-NIGHT FEVER VI   /   1.13.1   /   COMMUNITY EDITION
+NIGHT FEVER VI   /   1.29.0   /   COMMUNITY EDITION
 
 A single-player zombie outbreak for GTA VI free roam.
+
+NEW IN 1.29.0
+Biting sounds come with the mod and are on from the start, for your bites and
+for other zombies. Turn them off with "Biting and zombie sounds" in the
+VISE Menu. The mod remembers the choice. If you have your own sound pack in
+scripts\NightFeverVI, it is used first.
+The quarantine zone starts by itself at 2,500 infected, on a road near you.
+It is the same fenced zone with soldiers that the test built. The main panel
+shows how far away it is, and the VISE Menu shows its full count.
+It closes below 1,750, at Cobalt or at government collapse. When you travel
+more than 330 m away, a new one starts where you are. At the military base
+it is built at the base.
+The quarantine test is gone and 7 does nothing for now.
+Test a riot and Test gridlock are still in the VISE Menu.
+This passed simulation tests only, so save first.
+Copy the full scripts folder over the old one, including NightFeverVI.
+
+FROM 1.18.1
+Patrol planes make straight flyovers. Cobalt jets hold a level formation
+and helicopters turn gradually. Cobalt checks nearby vehicles and objects
+before impact. Passes cancel when too little ground has loaded.
+For best results, face an open district near street level.
+The previous build crashed in a live strike. This revision has passed
+simulation tests only. Save your progress before using Cobalt.
+
+COBALT
+Operation Cobalt now hits in waves. It can wreck cars, break objects and
+collapse modular buildings. Only some map buildings can come down.
+This version keeps the 25,000 infection limit and district simulation.
+Copy the full scripts folder, including the new nfvi_cobalt.luau library.
+
+LIVE STRIKE AND FLASH WARNING
+In zombie mode, face a clear area. In VISE Menu > Night Fever VI, choose
+Arm Operation Cobalt, then Confirm live strike within 12 seconds.
+Cancel Cobalt strike is available until the countdown ends.
+This causes gameplay damage. People can die. Game fires, broken objects
+and vehicle damage can remain after the mod resets. Use free roam.
+Strike flash and glow controls the scripted flash. The explosions can
+still produce bright light and camera shake.
 
 BEFORE INSTALLING
 You need your own game and a working VODKA installation with VISE.
@@ -14,10 +53,22 @@ INSTALL
    scripts\lib\world_helpers.luau. If it is missing, check your VISE setup.
 3. Back up any older Night Fever files. Copy the included scripts folder
    into that VODKA folder. Merge the folders and keep all other scripts.
-   Check that the two files are at these paths relative to VODKA.
+   Check that the fourteen files are at these paths relative to VODKA.
 
    scripts\NightFeverVI.luau
    scripts\lib\nfvi_bite.luau
+   scripts\lib\nfvi_city.luau
+   scripts\lib\nfvi_cobalt.luau
+   scripts\lib\nfvi_convoy.luau
+   scripts\lib\nfvi_power.luau
+   scripts\lib\nfvi_riot.luau
+   scripts\lib\nfvi_zone.luau
+   scripts\NightFeverVI\plume-a.png
+   scripts\NightFeverVI\plume-b.png
+   scripts\NightFeverVI\nf_bite1.wav
+   scripts\NightFeverVI\nf_bite2.wav
+   scripts\NightFeverVI\nf_bite3.wav
+   scripts\NightFeverVI\nf_growl.wav
 
 4. Launch from VODKA with VISE and NightFeverVI enabled. If your launcher
    uses mod profiles, enable the script in your own profile.
@@ -29,21 +80,21 @@ End outbreak              0 or Numpad 0     Hold LS and click RS
 Bite                      B                 Click RS
 Scratch                   L                 Hold LB and click RS
 Headbutt a car            H                 Hold RB and click RS
-VISE Menu                 Insert or F4
+VISE Menu                 Insert
 
 LS and RS mean clicking the sticks. Face someone within two metres to bite.
-Swimming and boat pursuit are automatic. The game controls water entry.
+For a water bite, swim within 1.36 metres, face a swimmer and press Bite.
 Ending zombie mode resets the pack. Changes to the game world can remain.
 
 CHECK THE INSTALL
-Look for Night Fever VI 1.13.1 and Community in vise.log. If it is missing,
+Look for Night Fever VI 1.29.0 and Community in vise.log. If it is missing,
 check the active profile and make sure you did not create scripts\scripts.
-If bite tracks are unavailable, check the second file's location.
+If bite tracks are unavailable, check the bite module file's location.
 
 REMOVE
-Close the game and remove just the two files listed above. Keep the shared
+Close the game and remove just the fourteen files listed above. Keep the shared
 scripts folder, VISE libraries and other mods. Restore any files you backed up.
 
 This edition includes an original bite motion and uses the game's audio.
-No private sound pack, game files, launchers, profiles or saves are included.
+The bite and growl sounds were made for this mod. No game files, launchers, profiles or saves are included.
 Read GAMEPLAY.md for infection rules, map icons and outbreak stages.
